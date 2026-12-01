@@ -1,1 +1,375 @@
-{}
+{
+  "u": {
+    "deha111": {
+      "role": "t"
+    },
+    "alperen31": {
+      "role": "s"
+    },
+    "Deha": {
+      "role": "s"
+    },
+    "Alpe": {
+      "role": "t"
+    },
+    "Ereb42": {
+      "role": "v"
+    },
+    "Deha.": {
+      "pw": "6a7a20793014b247761f9cd4d55851ea2955fbb37e46028b6d92934324f95526",
+      "role": "s"
+    },
+    "alperen": {
+      "pw": "3ee3d9bad12b92443b6355ba6138f083e4dd5d61f0640429e8d612413f786beb",
+      "role": "t"
+    },
+    "Deha..": {
+      "pw": "7c7938b64bd13528775f65533e7ff6a79a378b4452e9bc4a62cf37916ccf2b78",
+      "role": "t"
+    }
+  },
+  "l": [
+    {
+      "s": "alperen31",
+      "t": "deha111",
+      "st": "a"
+    },
+    {
+      "s": "Deha",
+      "t": "Alpe",
+      "st": "a"
+    },
+    {
+      "s": "Deha.",
+      "t": "alperen",
+      "st": "a"
+    }
+  ],
+  "h": [
+    {
+      "id": "h1795867555737",
+      "t": "deha111",
+      "s": "alperen31",
+      "title": "toplama kampı testi",
+      "sub": "Matematik",
+      "n": 5,
+      "due": "2026-11-29",
+      "done": 1,
+      "score": 5
+    },
+    {
+      "id": "h1795867882375",
+      "t": "Alpe",
+      "s": "Deha",
+      "title": "Çöz",
+      "sub": "Tarih",
+      "n": 10,
+      "due": "2026-11-29",
+      "done": 1,
+      "score": 1
+    },
+    {
+      "id": "h1795867915296",
+      "t": "Alpe",
+      "s": "Deha",
+      "title": "Çöz",
+      "sub": "Matematik",
+      "n": 10,
+      "due": "2026-11-29",
+      "done": 1,
+      "score": 1
+    },
+    {
+      "id": "h1795867923824",
+      "t": "Alpe",
+      "s": "Deha",
+      "title": "Çöz",
+      "sub": "Türkçe",
+      "n": 10,
+      "due": "2026-11-29",
+      "done": 1,
+      "score": 2
+    },
+    {
+      "id": "h1795867931534",
+      "t": "Alpe",
+      "s": "Deha",
+      "title": "Çöz",
+      "sub": "Fen",
+      "n": 10,
+      "due": "2026-11-29",
+      "done": 1,
+      "score": 1
+    },
+    {
+      "id": "h1795867941294",
+      "t": "Alpe",
+      "s": "Deha",
+      "title": "Lülülü",
+      "sub": "Matematik",
+      "n": 10,
+      "due": "2026-11-29",
+      "done": 1,
+      "score": 4
+    },
+    {
+      "id": "h1795868022751",
+      "t": "Alpe",
+      "s": "Deha",
+      "title": "Duktur yok mu duktur",
+      "sub": "Türkçe",
+      "n": 10,
+      "due": "2026-11-29",
+      "done": 1,
+      "score": 2
+    },
+    {
+      "id": "h1796048911748",
+      "t": "alperen",
+      "s": "Deha.",
+      "title": "toplama kampı testi",
+      "sub": "Matematik",
+      "n": 5,
+      "due": "2026-12-01",
+      "done": 0,
+      "late": 0
+    }
+  ],
+  "n": [
+    {
+      "to": "Deha.",
+      "txt": "📘 Yeni ödev: toplama kampı testi (son 2026-12-01)",
+      "t": "30.11.2026 17:28:31",
+      "r": 1
+    },
+    {
+      "to": "Deha.",
+      "txt": "✅ alperen isteğini kabul etti.",
+      "t": "30.11.2026 17:28:22",
+      "r": 1
+    },
+    {
+      "to": "alperen",
+      "txt": "🔔 Deha. seninle bağlanmak istiyor.",
+      "t": "30.11.2026 17:28:19",
+      "r": 1
+    },
+    {
+      "to": "Alpe",
+      "txt": "✅ Deha, “Çöz” ödevini tamamladı: 1/10",
+      "t": "28.11.2026 15:41:07",
+      "r": 1
+    },
+    {
+      "to": "Alpe",
+      "txt": "✅ Deha, “Çöz” ödevini tamamladı: 2/10",
+      "t": "28.11.2026 15:41:02",
+      "r": 1
+    },
+    {
+      "to": "Alpe",
+      "txt": "✅ Deha, “Çöz” ödevini tamamladı: 1/10",
+      "t": "28.11.2026 15:40:55",
+      "r": 1
+    },
+    {
+      "to": "Alpe",
+      "txt": "✅ Deha, “Duktur yok mu duktur” ödevini tamamladı: 2/10",
+      "t": "28.11.2026 15:40:16",
+      "r": 1
+    },
+    {
+      "to": "Alpe",
+      "txt": "✅ Deha, “Lülülü” ödevini tamamladı: 4/10",
+      "t": "28.11.2026 15:40:06",
+      "r": 1
+    },
+    {
+      "to": "Ereb42",
+      "txt": "✅ Deha takip isteğini kabul etti.",
+      "t": "28.11.2026 15:14:04",
+      "r": 0
+    },
+    {
+      "to": "Deha",
+      "txt": "👨‍👩‍👧 Ereb42 ilerlemeni takip etmek istiyor.",
+      "t": "28.11.2026 15:13:52",
+      "r": 1
+    },
+    {
+      "to": "Deha",
+      "txt": "📘 Yeni ödev: Duktur yok mu duktur (son 2026-11-29)",
+      "t": "28.11.2026 15:13:42",
+      "r": 1
+    },
+    {
+      "to": "Deha",
+      "txt": "📘 Yeni ödev: Lülülü (son 2026-11-29)",
+      "t": "28.11.2026 15:12:21",
+      "r": 1
+    },
+    {
+      "to": "Deha",
+      "txt": "📘 Yeni ödev: Çöz (son 2026-11-29)",
+      "t": "28.11.2026 15:12:11",
+      "r": 1
+    },
+    {
+      "to": "Deha",
+      "txt": "📘 Yeni ödev: Çöz (son 2026-11-29)",
+      "t": "28.11.2026 15:12:03",
+      "r": 1
+    },
+    {
+      "to": "Deha",
+      "txt": "📘 Yeni ödev: Çöz (son 2026-11-29)",
+      "t": "28.11.2026 15:11:55",
+      "r": 1
+    },
+    {
+      "to": "Deha",
+      "txt": "📘 Yeni ödev: Çöz (son 2026-11-29)",
+      "t": "28.11.2026 15:11:22",
+      "r": 1
+    },
+    {
+      "to": "Deha",
+      "txt": "✅ Alpe isteğini kabul etti.",
+      "t": "28.11.2026 15:11:06",
+      "r": 1
+    },
+    {
+      "to": "Alpe",
+      "txt": "🔔 Deha seninle bağlanmak istiyor.",
+      "t": "28.11.2026 15:11:00",
+      "r": 1
+    },
+    {
+      "to": "deha111",
+      "txt": "✅ alperen31, “toplama kampı testi” ödevini tamamladı: 5/5",
+      "t": "28.11.2026 15:06:14",
+      "r": 1
+    },
+    {
+      "to": "alperen31",
+      "txt": "📘 Yeni ödev: toplama kampı testi (son 2026-11-29)",
+      "t": "28.11.2026 15:05:55",
+      "r": 0
+    },
+    {
+      "to": "alperen31",
+      "txt": "✅ deha111 isteğini kabul etti.",
+      "t": "28.11.2026 15:03:18",
+      "r": 0
+    },
+    {
+      "to": "deha111",
+      "txt": "🔔 alperen31 seninle bağlanmak istiyor.",
+      "t": "28.11.2026 15:03:12",
+      "r": 1
+    }
+  ],
+  "p": {},
+  "r": [
+    {
+      "s": "Deha",
+      "sub": "Matematik",
+      "sc": 2,
+      "n": 5,
+      "d": "28.11.2026"
+    },
+    {
+      "s": "Deha",
+      "sub": "Matematik",
+      "sc": 2,
+      "n": 5,
+      "d": "28.11.2026"
+    },
+    {
+      "s": "Deha",
+      "sub": "Matematik",
+      "sc": 1,
+      "n": 5,
+      "d": "28.11.2026"
+    },
+    {
+      "s": "Deha",
+      "sub": "Matematik",
+      "sc": 1,
+      "n": 5,
+      "d": "28.11.2026"
+    },
+    {
+      "s": "Deha",
+      "sub": "Matematik",
+      "sc": 2,
+      "n": 5,
+      "d": "28.11.2026"
+    },
+    {
+      "s": "Deha",
+      "sub": "Matematik",
+      "sc": 3,
+      "n": 10,
+      "d": "28.11.2026"
+    },
+    {
+      "s": "Deha",
+      "sub": "Matematik",
+      "sc": 1,
+      "n": 10,
+      "d": "28.11.2026"
+    },
+    {
+      "s": "Deha",
+      "sub": "Tarih",
+      "sc": 1,
+      "n": 6,
+      "d": "28.11.2026"
+    },
+    {
+      "s": "Deha",
+      "sub": "Türkçe",
+      "sc": 2,
+      "n": 6,
+      "d": "28.11.2026"
+    },
+    {
+      "s": "Deha",
+      "sub": "Fen",
+      "sc": 1,
+      "n": 6,
+      "d": "28.11.2026"
+    },
+    {
+      "s": "Deha",
+      "sub": "Türkçe",
+      "sc": 2,
+      "n": 6,
+      "d": "28.11.2026"
+    },
+    {
+      "s": "Deha",
+      "sub": "Matematik",
+      "sc": 4,
+      "n": 10,
+      "d": "28.11.2026"
+    },
+    {
+      "s": "alperen31",
+      "sub": "Matematik",
+      "sc": 5,
+      "n": 5,
+      "d": "28.11.2026"
+    }
+  ],
+  "f": [
+    {
+      "s": "Deha",
+      "v": "Ereb42",
+      "st": "a"
+    }
+  ],
+  "a": [],
+  "_t": 1796153232363
+}
